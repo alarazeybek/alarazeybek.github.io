@@ -1,117 +1,146 @@
-/* ----- NAVIGATION BAR FUNCTION ----- */
-function myMenuFunction(){
-  var menuBtn = document.getElementById("myNavMenu");
+/* ----- NAVIGATION BAR (mobile menu) ----- */
+const navHeader = document.getElementById("header");
+const navMenu = document.getElementById("myNavMenu");
+const navMenuBtn = document.getElementById("navMenuBtn");
 
-  if(menuBtn.className === "nav-menu"){
-    menuBtn.className += " responsive";
-  } else {
-    menuBtn.className = "nav-menu";
-  }
+function setMenu(open) {
+  navMenu.classList.toggle("responsive", open);
+  document.body.classList.toggle("menu-open", open);
+  navMenuBtn.setAttribute("aria-expanded", String(open));
+  navMenuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  const icon = navMenuBtn.querySelector("i");
+  icon.className = open ? "uil uil-times" : "uil uil-bars";
 }
 
-/* ----- ADD SHADOW ON NAVIGATION BAR WHILE SCROLLING ----- */
-window.onscroll = function() {headerShadow()};
+// kept for backwards compatibility with any old inline handler
+function myMenuFunction() {
+  setMenu(!navMenu.classList.contains("responsive"));
+}
 
+navMenuBtn.addEventListener("click", myMenuFunction);
+
+// close the menu after choosing a section, or with Escape
+navMenu.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => setMenu(false));
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") setMenu(false);
+});
+// close it if the screen grows back to desktop size
+window.matchMedia("(min-width: 901px)").addEventListener("change", e => {
+  if (e.matches) setMenu(false);
+});
+
+
+/* ----- SHADOW + SMALLER HEADER WHILE SCROLLING ----- */
 function headerShadow() {
-  const navHeader =document.getElementById("header");
-
-  if (document.body.scrollTop > 50 || document.documentElement.scrollTop >  50) {
-
-    navHeader.style.boxShadow = "0 1px 6px rgba(0, 0, 0, 0.1)";
-    navHeader.style.height = "70px";
-    navHeader.style.lineHeight = "70px";
-
-  } else {
-
-    navHeader.style.boxShadow = "none";
-    navHeader.style.height = "90px";
-    navHeader.style.lineHeight = "90px";
-
-  }
+  navHeader.classList.toggle("scrolled", window.scrollY > 50);
 }
 
 
 /* ----- TYPING EFFECT ----- */
-var typingEffect = new Typed(".typedText",{
-  strings : ["Alara","Developer","Photographer"],
-  loop : true,
-  typeSpeed : 100, 
-  backSpeed : 80,
-  backDelay : 2000
-})
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (window.Typed && !prefersReducedMotion) {
+  document.querySelector(".typedText").textContent = "";
+  new Typed(".typedText", {
+    strings: ["Alara", "an AI Engineer", "a Developer", "a Photographer"],
+    loop: true,
+    typeSpeed: 100,
+    backSpeed: 80,
+    backDelay: 2000
+  });
+}
 
 
-/* ----- ## -- SCROLL REVEAL ANIMATION -- ## ----- */
-const sr = ScrollReveal({
-      origin: 'top',
-      distance: '80px',
-      duration: 2000,
-      reset: true     
-})
+/* ----- SCROLL REVEAL ANIMATION ----- */
+// Runs once per element (reset: false) so content never disappears while
+// reading on a phone, uses a shorter distance on small screens, and is
+// skipped entirely for people who ask for reduced motion.
+if (window.ScrollReveal && !prefersReducedMotion) {
+  const isSmall = window.matchMedia("(max-width: 900px)").matches;
+  const distance = isSmall ? "30px" : "60px";
+  const base = { distance, duration: isSmall ? 900 : 1400, reset: false, mobile: true };
 
-/* -- HOME -- */
-sr.reveal('.featured-text-card',{})
-sr.reveal('.featured-name',{delay: 100})
-sr.reveal('.featured-text-info',{delay: 200})
-sr.reveal('.featured-text-btn',{delay: 200})
-sr.reveal('.social_icons',{delay: 200})
-sr.reveal('.featured-image',{delay: 300})
+  const sr = ScrollReveal({ ...base, origin: "top" });
+  sr.reveal(".featured-text-card", {});
+  sr.reveal(".featured-name", { delay: 100 });
+  sr.reveal(".featured-text-info", { delay: 200 });
+  sr.reveal(".featured-text-btn", { delay: 200 });
+  sr.reveal(".social_icons", { delay: 200 });
+  sr.reveal(".featured-image", { delay: 300 });
+  sr.reveal(".top-header", {});
+  sr.reveal(".project-box", { interval: 120, origin: "bottom" });
+  sr.reveal(".exp-info", { origin: "bottom", interval: 100 });
+
+  // side slides only on wide screens; on phones everything rises from below
+  const srLeft = ScrollReveal({ ...base, origin: isSmall ? "bottom" : "left" });
+  srLeft.reveal(".about-info", { delay: 100 });
+  srLeft.reveal(".contact-info", { delay: 100 });
+  srLeft.reveal(".col-70", { delay: 100 });
+
+  const srRight = ScrollReveal({ ...base, origin: isSmall ? "bottom" : "right" });
+  srRight.reveal(".skills-box", { delay: 100 });
+  srRight.reveal(".quote-box", { delay: 100 });
+  srRight.reveal(".col-30", { delay: 100 });
+}
 
 
-/* -- PROJECT BOX -- */
-sr.reveal('.project-box',{interval: 200})
+/* ----- PROJECT CARDS: tap to open on touch screens ----- */
+const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
 
-/* -- HEADINGS -- */
-sr.reveal('.top-header',{})
+document.querySelectorAll(".project-box").forEach(box => {
+  box.setAttribute("tabindex", "0");
+  box.setAttribute("role", "button");
+  box.setAttribute("aria-label", (box.querySelector("h3")?.textContent || "Project") + ": show details");
 
-/* ----- ## -- SCROLL REVEAL LEFT_RIGHT ANIMATION -- ## ----- */
+  box.addEventListener("click", e => {
+    if (canHover.matches) return;           // desktop uses hover
+    if (e.target.closest("a")) return;      // let links inside work
+    const willOpen = !box.classList.contains("open");
+    document.querySelectorAll(".project-box.open").forEach(b => b.classList.remove("open"));
+    box.classList.toggle("open", willOpen);
+  });
 
-/* -- ABOUT INFO & CONTACT INFO -- */
-const srLeft = ScrollReveal({
-origin: 'left',
-distance: '80px',
-duration: 2000,
-reset: true
-})
-
-srLeft.reveal('.about-info',{delay: 100})
-srLeft.reveal('.contact-info',{delay: 100})
-
-/* -- ABOUT SKILLS & FORM BOX -- */
-const srRight = ScrollReveal({
-  origin: 'right',
-  distance: '80px',
-  duration: 2000,
-  reset: true
-})
-
-srRight.reveal('.skills-box',{delay: 100})
-srRight.reveal('.form-control',{delay: 100})
-
+  box.addEventListener("keydown", e => {
+    if ((e.key === "Enter" || e.key === " ") && e.target === box) {
+      e.preventDefault();
+      box.classList.toggle("open");
+    }
+  });
+});
 
 
 /* ----- CHANGE ACTIVE LINK ----- */
-
-const sections = document.querySelectorAll('section[id]')
+const sections = document.querySelectorAll("section[id]");
 
 function scrollActive() {
-const scrollY = window.scrollY;
+  const scrollY = window.scrollY;
+  const offset = navHeader.offsetHeight + 20;
 
-sections.forEach(current =>{
-  const sectionHeight = current.offsetHeight,
-      sectionTop = current.offsetTop - 50,
-    sectionId = current.getAttribute('id')
-
-  if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) { 
-
-      document.querySelector('.nav-menu a[href*=' + sectionId + ']').classList.add('active-link')
-
-  }  else {
-
-    document.querySelector('.nav-menu a[href*=' + sectionId + ']').classList.remove('active-link')
-
-  }
-})
+  sections.forEach(current => {
+    const sectionTop = current.offsetTop - offset;
+    const sectionHeight = current.offsetHeight;
+    const link = document.querySelector('.nav-menu a[href="#' + current.id + '"]');
+    if (!link) return;
+    link.classList.toggle("active-link", scrollY >= sectionTop && scrollY < sectionTop + sectionHeight);
+  });
 }
 
-window.addEventListener('scroll', scrollActive)
+let ticking = false;
+window.addEventListener("scroll", () => {
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    headerShadow();
+    scrollActive();
+    ticking = false;
+  });
+}, { passive: true });
+
+headerShadow();
+scrollActive();
+
+/* ----- FOOTER YEAR ----- */
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();

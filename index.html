@@ -2,7 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Alara Zeybek, AI Engineer at Jotform and Bilkent Computer Science graduate. Multi-agent systems, RAG, real-time voice AI and full-stack products.">
+    <meta name="theme-color" content="#fafafa">
+    <meta property="og:title" content="Alara Zeybek | AI Engineer">
+    <meta property="og:description" content="AI Engineer at Jotform. Multi-agent systems, RAG, real-time voice AI and full-stack products.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.alarazeybek.com/">
+    <meta property="og:image" content="https://www.alarazeybek.com/assets/images/ally.png">
 
     <!-- --------- UNICONS ---------- -->
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
@@ -13,52 +20,32 @@
     <!-- --------- FAVICON ---------- -->
     <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
 
-    <title>Alara Zeybek</title>
+    <title>Alara Zeybek | AI Engineer</title>
 </head>
 <body>
    <div class="container">
     <!-- --------------- HEADER --------------- -->
       <nav id="header">
-        <div class="nav-logo">
+        <a href="#home" class="nav-logo">
             <p class="nav-name">Zeybek</p>
-            <span></span>
-        </div>
+        </a>
         <div class="nav-menu" id="myNavMenu">
             <ul class="nav_menu_list">
-                <li class="nav_list">
-                    <a href="#home" class="nav-link active-link">Home</a>
-                    <div class="circle"></div>
-                </li>
-                <li class="nav_list">
-                    <a href="#about" class="nav-link">About</a>
-                    <div class="circle"></div>
-                </li>
-                <li class="nav_list">
-                    <a href="#experiences" class="nav-link">Experiences</a>
-                    <div class="circle"></div>
-                </li>
-                <li class="nav_list">
-                    <a href="#projects" class="nav-link">Projects</a>
-                    <div class="circle"></div>
-                </li>
-                <li class="nav_list">
-                    <a href="#hobbies" class="nav-link">Certificates & Hobbies</a>
-                    <div class="circle"></div>
-                </li>
-                <li class="nav_list">
-                    <a href="#contact" class="nav-link">Contact</a>
-                    <div class="circle"></div>
-                </li>
+                <li class="nav_list"><a href="#home" class="nav-link active-link">Home</a></li>
+                <li class="nav_list"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav_list"><a href="#experiences" class="nav-link">Experience</a></li>
+                <li class="nav_list"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav_list"><a href="#hobbies" class="nav-link">Awards & Hobbies</a></li>
+                <li class="nav_list"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
+            <a href="assets/alara_zeybek.pdf" download class="btn nav-menu-cv">Download CV <i class="uil uil-file-alt"></i></a>
         </div>
         <div class="nav-button">
-            <a href="assets/alara_zeybek.pdf" download>
-                <button class="btn">Download CV <i class="uil uil-file-alt"></i></button>
-            </a>
+            <a href="assets/alara_zeybek.pdf" download class="btn">Download CV <i class="uil uil-file-alt"></i></a>
         </div>
-        <div class="nav-menu-btn">
-            <i class="uil uil-bars" onclick="myMenuFunction()"></i>
-        </div>
+        <button class="nav-menu-btn" id="navMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="myNavMenu">
+            <i class="uil uil-bars"></i>
+        </button>
       </nav>
 
 
@@ -68,37 +55,40 @@
        <section class="featured-box" id="home">
           <div class="featured-text">
             <div class="featured-text-card">
-                <span>Alara Zeybek</span>
+                <span>AI Engineer @ Jotform</span>
             </div>
             <div class="featured-name">
-                <p>I'm <span class="typedText"></span></p>
+                <p>I'm <span class="typedText">Alara</span></p>
             </div>
             <div class="featured-text-info">
                 <p>
-                    Recently graduated in Computer Science from İhsan Doğramacı Bilkent University, with a strong background 
-                    in software development and AI-driven systems. Graduated with high honors from Lycée de Tevfik Fikret, 
-                    fluent in French (B2) and English (IELTS 7.0).<br><br>
-                    I enjoy working in multicultural environments and building meaningful projects with people who share the same passion for technology and innovation.
+                    I build AI systems that ship: multi-agent pipelines, RAG and real-time voice agents running in production at Jotform.
+                    Computer Science graduate of İhsan Doğramacı Bilkent University and former Google Lens intern in Zurich.
+                </p>
+                <p>
+                    I enjoy taking products end to end, from the first prototype to something people use every day,
+                    and working with people who share the same passion for technology.
                 </p>
             </div>
             <div class="featured-text-btn">
-                <button class="btn blue-btn">Email Me</button>
-                <a href="assets/alara_zeybek.pdf" download>
-                    <button class="btn">Download CV <i class="uil uil-file-alt"></i></button>
-                </a>
-            </div>            
+                <a href="mailto:alarazeybek@gmail.com" class="btn blue-btn">Email Me <i class="uil uil-envelope"></i></a>
+                <a href="assets/alara_zeybek.pdf" download class="btn">Download CV <i class="uil uil-file-alt"></i></a>
+            </div>
             <div class="social_icons">
-                <a href="http://linkedin.com/in/alara-zeybek-189479219" target="_blank">
+                <a href="https://www.linkedin.com/in/alara-zeybek/" target="_blank" rel="noopener" aria-label="LinkedIn">
                     <div class="icon"><i class="uil uil-linkedin-alt"></i></div>
                 </a>
-                <a href="https://github.com/alarazeybek" target="_blank">
+                <a href="https://github.com/alarazeybek" target="_blank" rel="noopener" aria-label="GitHub">
                     <div class="icon"><i class="uil uil-github-alt"></i></div>
+                </a>
+                <a href="mailto:alarazeybek@gmail.com" aria-label="Email">
+                    <div class="icon"><i class="uil uil-envelope"></i></div>
                 </a>
             </div>
           </div>
           <div class="featured-image">
             <div class="image">
-                <img src="assets/images/ally.png" alt="avatar">
+                <img src="assets/images/ally.png" alt="Alara Zeybek" width="476" height="488">
             </div>
           </div>
           <div class="scroll-icon-box">
@@ -107,8 +97,8 @@
                 <p>Scroll Down</p>
             </a>
           </div>
-
        </section>
+
        <!-- -------------- ABOUT BOX ---------------- -->
        <section class="section" id="about">
           <div class="top-header">
@@ -118,624 +108,603 @@
             <div class="col">
                 <div class="about-info">
                     <h3>My introduction</h3>
-                    <p>I studied computer science at Bilkent University with hands-on experience in AI, backend development, and scalable system design. I have contributed to projects at Google Lens and Jotform, working on backend migration, confidence filtering algorithms, and real-time conversational AI systems. Skilled in C++, Python, Java, React, and Flask, I have developed full-stack applications, AI prototypes, and multimodal ML pipelines.
-                        <br><br>
-                        I enjoy building end-to-end applications and experimenting with new perspectives and technologies. Driven by curiosity and creativity, I bring a problem-solving mindset and a forward-thinking approach to every project I take on.
+                    <p>
+                        I am an AI Engineer at Jotform, where I build autonomous agent systems that do a full product team's work:
+                        an engine that turns thousands of customer requests into ready-to-build product ideas, a pipeline that has shipped
+                        300+ widgets, and agents that have resolved 500+ production bugs. Before that I helped build Jotform's real-time
+                        voice AI agent from its first prototype, and I interned at Google Lens in Zurich.
                     </p>
+                    <p>
+                        Outside work I build my own products, from the software that runs a dolphin park in Alanya to an AI voice memoir app.
+                        My team also won fal.ai's Best Data Science award at the Wraith x fal Hackathon.
+                    </p>
+                    <div class="about-education">
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <i class="uil uil-graduation-cap"></i>
+                            <div>
+                                <strong>İhsan Doğramacı Bilkent University</strong>
+                                <span>BS in Computer Science, Ankara</span>
+                                <span>Top 0.36% of ~2.5M candidates in Turkey's national university entrance exam</span>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <i class="uil uil-book-open"></i>
+                            <div>
+                                <strong>Lycée Tevfik Fikret (LabelFrancÉducation)</strong>
+                                <span>Baccalaureate-equivalent diploma with high honors, 50% scholarship</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="col">
+            <div class="col col-skills">
                 <div class="skills-box">
-                    <div class="skills-header">
-                        <h3>Languages</h3>
-                    </div>
+                    <div class="skills-header"><h3>Programming</h3></div>
                     <div class="skills-list">
-                        <span>Proficient French (Dalf B2)</span>
-                        <span>Proficient English (IELTS 7.0)</span>
-                        <span>Fluent Turkish</span>
-                    </div>
-                </div>
-                <div class="skills-box">
-                    <div class="skills-header">
-                        <h3>Languages 2</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span>Java</span>
                         <span>Python</span>
-                        <span>C++</span>
-                        <span>C</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>Javascript</span>
-                        <span>Dart</span>
-                        <span>.NET</span>
-                        <span>System Verilog</span>
-                        <span>Sql</span>
+                        <span>TypeScript / JavaScript</span>
+                        <span>PHP</span>
+                        <span>C / C++</span>
+                        <span>Java</span>
+                        <span>C#</span>
+                        <span>SQL</span>
                     </div>
                 </div>
                 <div class="skills-box">
-                    <div class="skills-header">
-                        <h3>Technologies</h3>
-                    </div>
+                    <div class="skills-header"><h3>AI & ML</h3></div>
                     <div class="skills-list">
-                        <span>Unity</span>
-                        <span>Flutter</span>
-                        <span>Android Studio</span>
-                        <span>Pandas</span>
+                        <span>Multi-agent systems</span>
+                        <span>RAG (Qdrant)</span>
+                        <span>Real-time voice</span>
+                        <span>Claude / OpenAI / Gemini APIs</span>
+                        <span>Fine-tuning</span>
+                        <span>PyTorch</span>
+                        <span>Hugging Face</span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skills-header"><h3>Engineering</h3></div>
+                    <div class="skills-list">
+                        <span>React</span>
+                        <span>React Native</span>
+                        <span>FastAPI</span>
                         <span>Flask</span>
+                        <span>PostgreSQL</span>
+                        <span>SQL Server</span>
+                        <span>Redis</span>
                         <span>Docker</span>
+                        <span>Azure</span>
+                        <span>Git</span>
+                        <span>Playwright</span>
                     </div>
                 </div>
                 <div class="skills-box">
-                    <div class="skills-header">
-                        <h3>Database</h3>
-                    </div>
+                    <div class="skills-header"><h3>Languages</h3></div>
                     <div class="skills-list">
-                        <span>MySQL</span>
-                        <span>PostgreSQL</span>
+                        <span>Turkish (native)</span>
+                        <span>English (IELTS 7.0)</span>
+                        <span>French (DALF B2)</span>
                     </div>
                 </div>
             </div>
           </div>
        </section>
 
-       <!-- -------------- Experience BOX ---------------- -->
-
+       <!-- -------------- EXPERIENCE BOX ---------------- -->
        <section class="section" id="experiences">
         <div class="top-header">
-          <h1>Experiences</h1>
+          <h1>Experience</h1>
         </div>
-        <div class="project-container">
-            <div class="row">
-                <div class="exp-info">
-                    <div class="row">
-                        <h2>Jotform</h2>
-                        <h4>Ankara, Turkey</h4>
-                    </div>
-                    <div class="row">
-                        <h3>DaVinci AI Team</h3>
-                        <h5>September 2024 - Now</h5>
-                    </div>
-                    <h5>Software Engineer</h5>
-                    <p>
-                    I architected and deployed to production supporting multi-language conversational 
-                    AI voice agent systems featuring a sophisticated multi-agent architecture to provide 
-                    rapid contextual responses, natural speech conversion with PII collection, real-time 
-                    interruption detection, structured data gathering, and autonomous conversation management.
-                     Built a comprehensive real-time audio processing pipeline integrating STT and TTS services 
-                     via bidirectional WebSocket streaming, implementing noise reduction methods, adaptive echo 
-                     cancellation, and intelligent audio buffering with sentence-level segmentation. Designed 
-                     dual-LLM provider architecture with automatic failover, per-agent model optimization, and cost tracking.
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="exp-info">
-                    <div class="row">
-                        <h2>Jotform</h2>
-                        <h4>Ankara, Turkey</h4>
-                    </div>
-                    <div class="row">
-                        <h3>DaVinci AI Team</h3>
-                        <h5>August - September 2024</h5>
-                    </div>
-                    <h5>Data Science Intern</h5>
-                    <p>
-                    I developed a pioneering Agent Builder prototype within the DaVinci AI team, enabling AI-powered form completion through a
-                    conversational interface. Designed and implemented the frontend for agent creation using HTML and CSS, capturing crucial
-                    parameters such as personality behavior, and knowledge base. Engineered complex backend logic with Flask to process user
-                    inputs and generate contextual responses. Implemented real-time messaging capabilities and robust error handling to enhance
-                    user experience. Spearheaded the development of a dynamic persona assignment system, significantly improving user
-                    engagement. Utilized Docker for containerization and GitHub for version control. Conducted thorough testing and optimization
-                    to ensure system reliability and performance under concurrent user loads.
+        <div class="exp-container">
 
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="exp-info">
-                    <div class="row">
+            <article class="exp-info">
+                <header class="exp-head">
+                    <div>
+                        <h2>Jotform</h2>
+                        <h3>AI Engineer</h3>
+                    </div>
+                    <div class="exp-meta">
+                        <span><i class="uil uil-map-marker"></i> Ankara, Turkey</span>
+                        <span><i class="uil uil-calendar-alt"></i> September 2025 – Present</span>
+                    </div>
+                </header>
+
+                <h4>AI product-discovery engine <em>(sole developer)</em></h4>
+                <ul>
+                    <li>Built a RAG system that turns thousands of free-text customer requests into ranked, ready-to-build product ideas, filtering out demand that existing products already cover.</li>
+                    <li>Matched requests against 342 products with 1,024-dim Qdrant embeddings and LLM decision agents, then scaled the 17,500-line Python prototype into a production PHP service. 1,416 requests became a 524-idea catalog.</li>
+                </ul>
+
+                <h4>Autonomous product-development pipeline <em>(lead developer, 3-engineer core team)</em></h4>
+                <ul>
+                    <li>Built an agent system that does a full product team's work, from UX design and React/PHP code to testing, docs, pull requests and customer replies. 300+ widgets shipped, 1,000+ requests closed; showcased by OpenAI.</li>
+                    <li>Orchestrated 12 dependency-aware stages with validated JSON handoffs, human approval gates and rollback; agents make judgment calls while deterministic code validates and publishes.</li>
+                    <li>Kept long multi-provider agent runs reliable (persistent sessions, retries, recovery) and verified every build on up to 10 isolated browser workers that submit real forms.</li>
+                </ul>
+
+                <h4>Autonomous bug-resolution system</h4>
+                <ul>
+                    <li>Built agents that take a bug report to a shipped fix: triage, isolated reproduction, patch, independent review, re-test, pull request with CI and a customer reply. 500+ production bugs resolved.</li>
+                    <li>Every fix is proven by before/after evidence bound to its Git revision and approved in one review dashboard (PHP, React).</li>
+                </ul>
+
+                <h4>Company-wide AI workflow platform</h4>
+                <ul>
+                    <li>Helped turn local agent pipelines into a company-wide platform for launching and monitoring AI workflows (PHP, Redis, Python, Podman), with live traces, artifacts and token spend.</li>
+                    <li>Owned its credential security (fail-closed sync) and built a self-improvement loop in which an AI reviewer audits failed runs and files fix tickets.</li>
+                </ul>
+            </article>
+
+            <article class="exp-info">
+                <header class="exp-head">
+                    <div>
+                        <h2>Jotform</h2>
+                        <h3>Part-Time Data Scientist</h3>
+                    </div>
+                    <div class="exp-meta">
+                        <span><i class="uil uil-map-marker"></i> Ankara, Turkey</span>
+                        <span><i class="uil uil-calendar-alt"></i> September 2024 – August 2025</span>
+                    </div>
+                </header>
+                <h4>Real-time AI voice agent <em>(core developer from the first prototype)</em></h4>
+                <ul>
+                    <li>Helped build Jotform's voice AI agent from its first prototype: multilingual phone and web calls, answered in under 3 seconds on average.</li>
+                    <li>Before speech-to-speech models, designed a cascaded STT, LLM, TTS pipeline of specialized agents: one decides when to speak or yield, one masks latency with short acknowledgments, one rewrites answers for speech.</li>
+                    <li>Built for real phone conditions: an interruption cancels the in-flight reply, agents share one conversation state, and noisy or delayed audio is handled.</li>
+                </ul>
+            </article>
+
+            <article class="exp-info">
+                <header class="exp-head">
+                    <div>
+                        <h2>Jotform</h2>
+                        <h3>Data Science Intern, DaVinci AI Team</h3>
+                    </div>
+                    <div class="exp-meta">
+                        <span><i class="uil uil-map-marker"></i> Ankara, Turkey</span>
+                        <span><i class="uil uil-calendar-alt"></i> August – September 2024</span>
+                    </div>
+                </header>
+                <ul>
+                    <li>Built an AI Agent Builder prototype for creating persona-based conversational agents from templates, enabling AI-powered form completion through chat.</li>
+                    <li>Implemented the agent-creation frontend (personality, behavior, knowledge base) and the Flask backend with real-time messaging; containerized with Docker.</li>
+                </ul>
+            </article>
+
+            <article class="exp-info">
+                <header class="exp-head">
+                    <div>
                         <h2>Google</h2>
-                        <h4>Zurich, Switzerland</h4>
+                        <h3>STEP Intern, Google Lens</h3>
                     </div>
-                    <div class="row">
-                        <h3>Google Lens Team</h3>
-                        <h5>July - October 2023</h5>
+                    <div class="exp-meta">
+                        <span><i class="uil uil-map-marker"></i> Zurich, Switzerland</span>
+                        <span><i class="uil uil-calendar-alt"></i> July – October 2023</span>
                     </div>
-                    <h5>Tech Intern</h5>
-                    <p>
-                    I had a role on Google Lens backend system migration. It was specifically focused on the confidence filters where the
-                    compatibility of the information obtained from the Lens ML models with the user input is evaluated. To achieve my project’s
-                    goal, I deprecated outdated python modules that perform manual filtering in the confidence filtering section and ensured a
-                    streamlined, updated codebase. I developed robust C++ filters specifically designed to manage and to improve confidence
-                    handling algorithms; conducted usability tests; upgraded and enhanced the infrastructure of Google Lens and contributed to
-                    significant improvements in the platform's performance and scalability.
-
-                    </p>
-                </div>
-            </div>
+                </header>
+                <ul>
+                    <li>Migrated Lens's confidence filters, the layer that decides which ML-detected objects are reliable enough to reach users, to a new backend.</li>
+                    <li>Designed and implemented C++ filtering components for confidence handling and refactored the legacy, manually tuned Python filters.</li>
+                    <li>Ran usability tests and contributed to performance and scalability upgrades; the code still runs in Lens production today.</li>
+                </ul>
+            </article>
         </div>
       </section>
 
        <!-- -------------- PROJECT BOX ---------------- -->
-
        <section class="section" id="projects">
         <div class="top-header">
           <h1>Projects</h1>
+          <span class="touch-hint">Tap a card to read more</span>
         </div>
+
+        <h2 class="project-group-title">Products & Hackathons</h2>
         <div class="project-container">
-            <div class="project-box">
-                <i class="uil uil-globe"></i>
-                <h3>Plutos Equities</h3>
-                <div class="default-text" >
-                <h4>Financial Forecasting Platform</h4>
-                <label>Graduation Project</label>
-                <label>Awarded Project</label>
-                <label>FastAPI, React, Python</label>
-                <label>LSTM, Gradient Boosting, BERT</label>
-                <label>Group of 5 People</label>
+
+            <div class="project-box featured">
+                <span class="badge"><i class="uil uil-trophy"></i> fal.ai Best Data Science Award</span>
+                <i class="uil uil-image-edit"></i>
+                <h3>Wraith Setup Visualizer</h3>
+                <div class="default-text">
+                    <h4>Wraith x fal Hackathon, Ankara (Feb 2026)</h4>
+                    <label>FLUX.2 Klein 9B + LoRA fine-tune</label>
+                    <label>Gemini 2.5 Pro as visual judge</label>
+                    <label>FastAPI, Firebase, fal.ai</label>
+                    <label>Team of 3</label>
                 </div>
                 <div class="hover-text">
                     <p>
-                        Plutos Equities is a data science project that predicts next-quarter financial metrics like EPS, net income, and gross profit for 80 NASDAQ companies. It combines structured financial data with unstructured text sources using BERT-based sentiment models, LSTM time-series forecasting, and gradient boosting. The system processes over 25 years of financial reports to deliver accurate, explainable, and data-driven predictions for corporate performance, built on one of the largest and cleanest financial datasets available in the market.
-                        <br>
-                        Relevant link: <a href="https://plutos-equities.github.io/senior-project-site/index.html">Plutos Equities Info</a>
+                        Upload a photo of a gaming setup, pick Wraith keyboards, mice or mousepads, and see them placed into your own desk,
+                        either replacing what is there or added from scratch. Each request generates three candidates with a
+                        LoRA fine-tuned FLUX.2 Klein image-editing model on fal.ai, and a vision LLM (Gemini 2.5 Pro) judges them to pick
+                        the most faithful result. We built it end to end: FastAPI backend, Firebase product catalog and the web app, where I built
+                        the profile page and the product list with search, filtering and sorting. fal.ai gave us a special <strong>Best Data Science</strong> award.
                     </p>
                 </div>
-                <h3></h3>
             </div>
+
             <div class="project-box">
-                <i class="uil uil-file"></i>
-              <h3>Data Privacy</h3>
-              <div class="default-text" >
-                <h4>Research Project</h4>
-                <label>Internet Voting Systems</label>
-                <label>Mixnets, Homomorphic Encryption</label>
-                <label>Zero-Knowledge Proofs</label>
-                <label>Literature Review, Threat Modeling</label>
-                <label>Group Project of 5 People</label>
+                <i class="uil uil-ticket"></i>
+                <h3>Sealanya Operations Platform</h3>
+                <div class="default-text">
+                    <h4>Freelance, sole engineer (2025 – present)</h4>
+                    <label>Python, PySide6</label>
+                    <label>SQL Server, Pavo POS</label>
+                    <label>~29K lines, 40+ tests</label>
+                    <label>In daily use</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        The software that runs a dolphin park in Alanya day to day: ticket desks, turnstiles, bar POS and accounting.
+                        Five desktop apps on one SQL Server database, wired to card terminals, barcode ticket printers and gate turnstiles.
+                        About 29K lines of code with 40+ tests. It is in daily use and I still consult for the business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-chart-line"></i>
+                <h3>Plutos Equities</h3>
+                <div class="default-text">
+                    <h4>Financial Forecasting Platform</h4>
+                    <label>Graduation project, Bilkent award</label>
+                    <label>Accepted to TÜBİTAK BiGG</label>
+                    <label>Python, Azure, FastAPI, React</label>
+                    <label>LSTM, FinBERT</label>
+                    <label>Team of 5</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        Forecasts quarterly earnings metrics (revenue, EPS, net income) for the top 100 NASDAQ companies before results are announced.
+                        I led development end to end: data pipelines from SEC filings, macro data and news, FinBERT sentiment features,
+                        forecasting models and the web app.
+                        <br>
+                        Project site: <a href="https://plutos-equities.github.io/senior-project-site/index.html" target="_blank" rel="noopener">Plutos Equities</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-microphone"></i>
+                <h3>Suna</h3>
+                <div class="default-text">
+                    <h4>AI Voice Memoir App (2026)</h4>
+                    <label>React Native, TypeScript</label>
+                    <label>Supabase, Gemini Live</label>
+                    <label>Personal product</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        Older adults tell their life stories by talking with an AI companion; families keep them in a private archive
+                        and a printed book linked to the original voice. Real-time voice with interruptions and reconnection,
+                        AI memory extraction tied to the speaker's exact words, and row-level security on every table.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-coffee"></i>
+                <h3>Falname</h3>
+                <div class="default-text">
+                    <h4>Coffee Fortune Web App</h4>
+                    <label>YOLOv8, FastAPI, Next.js</label>
+                    <label>Computer vision, LLMs</label>
+                    <label>Personal project</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        Reads Turkish coffee-cup photos, detects shapes with a YOLOv8 model, matches them to meanings from an
+                        Ottoman-era fortune-telling dictionary and writes a personalized fortune with an LLM.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-robot"></i>
+                <h3>AI Agent Builder</h3>
+                <div class="default-text">
+                    <h4>Jotform internship prototype</h4>
+                    <label>Python, Flask, Docker</label>
+                    <label>Team of 2</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        A prototype for building persona-based AI agents from templates, enabling AI-powered form completion through a
+                        conversational interface. Frontend for agent creation (personality, behavior, knowledge base), Flask backend with
+                        real-time messaging, containerized with Docker.
+                        <br>
+                        GitHub: <a href="https://github.com/alarazeybek/AI-Agent-Demo" target="_blank" rel="noopener">AI-Agent-Demo</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-game-structure"></i>
+                <h3>Doom Flame</h3>
+                <div class="default-text">
+                    <h4>2D Horror Runner Game</h4>
+                    <label>Unity, C#</label>
+                    <label>Personal project</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        A 2D horror runner game with adaptive difficulty and a jumpscare system.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="project-group-title">Research</h2>
+        <div class="project-container">
+            <div class="project-box">
+              <i class="uil uil-comments-alt"></i>
+              <h3>MSR 2024 Mining Challenge: DevGPT</h3>
+              <div class="default-text">
+                <h4>Volunteer Researcher</h4>
+                <label>Asst. Prof. Anıl Koyuncu, Bilkent</label>
+                <label>Python, LLMs, prompt patterns</label>
+                <label>Team of 2</label>
               </div>
               <div class="hover-text">
                   <p>
-                    This research presents a comparative study on data privacy in Internet voting systems across Estonia, Switzerland, France, and Norway. 
-                    It evaluates each system using five criteria—voter participation, computational cost, anonymity, availability, and transparency. 
-                    The study assesses cryptographic techniques such as mixnets, homomorphic encryption, and zero-knowledge proofs, 
-                    proposing a framework for minimum privacy and performance standards in future i-voting systems.
+                    Mined 1,666 developer–ChatGPT conversations from GitHub and Hacker News to study prompt patterns,
+                    what makes answers succeed, and how developers reuse generated code.
                     <br>
-                    Research Paper: <a href="evoting.pdf">Data Privacy in Internet Voting Systems</a>
-                    </p>
-              </div>
-              <h3></h3>
-            </div>
-            <div class="project-box">
-                <i class="uil uil-file"></i>
-              <h3>Analogical Reasoning Word Transformation in BERT Variants</h3>
-              <div class="default-text" >
-                <h4>Research Project</h4>
-                <label>NLP, Analogical Reasoning, Word Transformation</label>
-                <label>BERT, RoBERTa, DeBERTa</label>
-                <label>Literature Review, Evaluation Metrics</label>
-                <label>Group Project of 4 People</label>
-              </div>
-              <div class="hover-text">
-                <p>
-                  This research investigates the ability of transformer-based language models to perform analogical reasoning 
-                  through word transformation tasks. Multiple BERT variants were evaluated on structured and out-of-distribution 
-                  analogy datasets derived from ConceptNet, OpenHowNet, and GloVe-based synthetic benchmarks. 
-                  The study analyzes model behavior using quantitative evaluation metrics and compares performance across 
-                  architectures to assess generalization and reasoning capabilities beyond surface-level pattern matching.
-                  <br>
-                    Research Paper: <a href="nlp.pdf">Evaluating NLP Models in Analogical Reasoning Word Transformation Tasks</a>
-                    </p>
-              </div>
-              <h3></h3>
-            </div>
-            <div class="project-box">
-              <i class="uil uil-file"></i>
-              <h3>2024 MSR Challenge: DevGPT</h3>
-              <div class="default-text" >
-                <h4>Research Project</h4>
-                <label>LLM, ChatGPT, Prompt Engineering</label>
-                <label>Group Project of 2 People</label>
-              </div>
-              <div class="hover-text">
-                  <p>
-                    This research, presented at MSR 2024, investigates how software developers integrate ChatGPT into their workflows. 
-                    Analyzing 1,666 conversations from GitHub and HackerNews, we explored six research questions examining: common issue types, 
-                    prompt patterns and their correlation with success, developer profile distributions, code modification practices, 
-                    reproducibility of ChatGPT responses, and conversation structures. This work provides insights 
-                    into AI-assisted software development and how conversational AI tools are reshaping the developer experience across diverse skill levels.
-                    <br>
-                    Challenge Link: <a href="https://2024.msrconf.org/track/msr-2024-mining-challenge?">2024 MSR Challenge</a>
+                    Challenge: <a href="https://2024.msrconf.org/track/msr-2024-mining-challenge" target="_blank" rel="noopener">MSR 2024 Mining Challenge</a>
                 </p>
               </div>
-              <h3></h3>
             </div>
-            
+
             <div class="project-box">
-              <i class="uil uil-file"></i>
+              <i class="uil uil-brackets-curly"></i>
               <h3>CodeFume</h3>
-              <div class="default-text" >
-                <h4>Research Project</h4>
-                <label>LLM, Code Smells</label>
-                <label>Python, Java, C#</label>
-                <label>Object-Oriented Programming</label>
-                <label>Group Project of 5 People</label>
+              <div class="default-text">
+                <h4>LLM Code-Smell Detection & Refactoring</h4>
+                <label>Python, Gemini, GPT-4.1</label>
+                <label>Java and C# samples</label>
+                <label>Team of 5</label>
               </div>
                <div class="hover-text">
                    <p>
-                     CodeFume is an LLM-driven platform for detecting and refactoring object-oriented code smells through a two-stage prompt-based pipeline. 
-                     The system identifies four prevalent smells (Long Method, Large Class, Feature Envy, and God Object) and generates automated refactorings 
-                     grounded in SOLID principles. Evaluated on 100 Java and 54 C# samples, CodeFume achieves detection rates up to 100% and delivers 
-                     refactorings with 94% functional equivalence, reducing cyclomatic complexity by up to 76%. 
-                     The research also compares Google Gemini and GPT-4.1-nano, revealing trade-offs in maintainability preservation and token efficiency.
+                     A two-stage LLM pipeline that finds design flaws (Long Method, Large Class, Feature Envy, God Object) and rewrites the code
+                     following SOLID principles. Up to 76% lower cyclomatic complexity and 94% functional equivalence on 154 Java and C# samples.
                      <br>
-                     Research Paper: <a href="codefume.pdf">CodeFume: LLM-Powered Detection and Refactoring of Object-Oriented Code Smells</a>
+                     Paper: <a href="codefume.pdf" target="_blank">CodeFume (PDF)</a>
                      </p>
                </div>
-              <h3></h3>
             </div>
+
             <div class="project-box">
-              <i class="uil uil-robot"></i>
-              <h3>Agent Builder</h3>
-              <div class="default-text" >
-                <h4>AI-Powered Conversational Agent Platform</h4>
-                <label>Python, Flask, Docker, HTML, CSS</label>
-                <label>Group Project of 2 People</label>
+              <i class="uil uil-arrows-h-alt"></i>
+              <h3>Analogical Reasoning in Transformers</h3>
+              <div class="default-text">
+                <h4>NLP Research</h4>
+                <label>PyTorch, Hugging Face</label>
+                <label>BART, RoBERTa, DeBERTa, T5</label>
+                <label>Team of 4</label>
+              </div>
+              <div class="hover-text">
+                <p>
+                  Fine-tuned BART, RoBERTa, DeBERTa and T5 on word-transformation analogy tasks built from ConceptNet, OpenHowNet and
+                  GloVe-based benchmarks, and tested how well they generalize to analogies they have never seen.
+                  <br>
+                  Paper: <a href="nlp.pdf" target="_blank">Analogical Reasoning (PDF)</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="project-box">
+              <i class="uil uil-lock-alt"></i>
+              <h3>Internet Voting Privacy</h3>
+              <div class="default-text">
+                <h4>Data Privacy Research</h4>
+                <label>Mixnets, homomorphic encryption</label>
+                <label>Zero-knowledge proofs</label>
+                <label>Team of 5</label>
               </div>
               <div class="hover-text">
                   <p>
-                      Developed a Agent Builder prototype enabling AI-powered form completion through a conversational interface. 
-                      Designed and implemented the frontend for agent creation capturing parameters such as personality, behavior, and knowledge base. 
-                      Engineered backend logic with Flask to process user inputs and generate contextual responses, implementing real-time messaging 
-                      capabilities and robust error handling. Spearheaded development of a dynamic persona assignment system to enhance user engagement. 
-                      Utilized Docker for containerization and conducted thorough testing to ensure system reliability.
-                      <br>
-                      GitHub Repository: <a href="https://github.com/alarazeybek/AI-Agent-Demo">Demo presentation</a>  
+                    Compared Internet voting in Estonia, Switzerland, France and Norway on participation, computational cost, anonymity,
+                    availability and transparency, and proposed minimum privacy and performance standards for future systems.
+                    <br>
+                    Paper: <a href="evoting.pdf" target="_blank">Data Privacy in Internet Voting (PDF)</a>
+                  </p>
+              </div>
+            </div>
+        </div>
+
+        <h2 class="project-group-title">Other Projects</h2>
+        <div class="project-container">
+            <div class="project-box">
+                <i class="uil uil-shopping-bag"></i>
+                <h3>Bilco</h3>
+                <div class="default-text">
+                    <h4>Student Marketplace</h4>
+                    <label>ASP.NET, SignalR, Flutter</label>
+                    <label>Azure PostgreSQL</label>
+                    <label>Team of 5</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        A second-hand marketplace for students with listings, offers, a lost-and-found board and real-time chat.
+                        <br>
+                        Live: <a href="https://bilco-ed7fe.web.app/" target="_blank" rel="noopener">bilco.web.app</a>
                     </p>
-              </div>
-              <h3></h3>
+                </div>
             </div>
-            <div class="project-box">
-            <i class="uil uil-globe"></i>
-              <h3>Falname</h3>
-              <div class="default-text" >
-                <h4>Web Application</h4>
-                <label>Python, Flask, HTML, CSS, JavaScript</label>
-                <label>Image Processing, Computer Vision, LLMs</label>
-                <label>OOP and UML applied</label>
-                <label>Personal Project</label>
-              </div>
-              <div class="hover-text">
-                  <p>
-                      Falname is a Turkish coffee fortune-telling web application that combines image processing and LLMs. 
-                      The system preprocesses user-uploaded coffee cup photos, detects objects through computer vision techniques, 
-                      matches them with meanings from a traditional fortune-telling dictionary, and generates personalized fortune 
-                      readings using language models. This project serves as a practical exploration of image processing pipelines 
-                      while offering an engaging alternative to random fortune generators. Currently in development.
-                      </p>
-              </div>
-              <h3></h3>
-            </div>
+
             <div class="project-box">
                 <i class="uil uil-database"></i>
-              <h3>Aquapark Management System</h3>
-              <div class="default-text" >
-                <h4>Full-Stack Management Platform</h4>
-                <label>Python, Flask, MySQL</label>
-                <label>HTML, CSS</label>
-                <label>Database Design, OOP</label>
-                <label>Personal Project</label>
-              </div>
-              <div class="hover-text">
-                  <p>
-                      A comprehensive database-driven management platform for Sealanya Aquapark handling turnstile access control 
-                      and customer ticketing operations. Built end-to-end to strengthen object-oriented thinking and full-stack 
-                      development skills, the system features a fully designed MySQL relational database, backend APIs implemented 
-                      with Python and Flask, and a clean HTML/CSS frontend served over localhost. I engineered the complete data model, 
-                      implemented business logic for ticket validation and entry flow, and developed all UI and API layers, 
-                      resulting in a fully functional, integrated operational system.
-                      </p>
-              </div>
-              <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-globe"></i>
-              <h3>Hacettepe Lab Scheduler</h3>
-              <div class="default-text" >
-                <h4>Web Application</h4>
-                <label>Python, React</label>
-                <label>Personal Project</label>
-              </div>
-              <div class="hover-text">
-                  <p>
-                    Hacettepe Lab Scheduler is a web-based reservation system designed to streamline equipment booking 
-                    in university laboratories. The application provides an intuitive calendar interface that allows students 
-                    and researchers to reserve lab equipment, view availability, and manage bookings efficiently. 
-                    Built with a modern tech stack, the system aims to eliminate scheduling conflicts and improve resource 
-                    utilization across Hacettepe University's laboratory facilities. Currently in development.
+                <h3>Ticketify</h3>
+                <div class="default-text">
+                    <h4>Ticket Marketplace</h4>
+                    <label>Python, Flask, MySQL, Flutter</label>
+                    <label>Database design</label>
+                    <label>Team of 5</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        A ticket sales platform with buyers, organizers, support staff and admins, built around a carefully designed relational database.
+                        <br>
+                        GitHub: <a href="https://github.com/At1llaes22/ticketify" target="_blank" rel="noopener">ticketify</a>
                     </p>
-              </div>
-              <h3></h3>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-brackets-curly"></i>
+                <h3>Pine</h3>
+                <div class="default-text">
+                    <h4>A New Programming Language</h4>
+                    <label>Lex, Yacc, BNF</label>
+                    <label>Team of 3</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        A programming language with its grammar defined in BNF, tokenized with Lex and parsed with Yacc.
+                        <br>
+                        GitHub: <a href="https://github.com/alarazeybek/Pine" target="_blank" rel="noopener">Pine</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-mobile-android"></i>
+                <h3>Hitchhiking App</h3>
+                <div class="default-text">
+                    <h4>Android Application</h4>
+                    <label>Java, Android Studio, Firebase</label>
+                    <label>Personal project</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        Connects students with drivers heading the same way on campus. Riders post requests, drivers accept them,
+                        and every interaction is recorded for safety.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <i class="uil uil-server"></i>
+                <h3>Systems & Hardware</h3>
+                <div class="default-text">
+                    <h4>Low-level coursework projects</h4>
+                    <label>C, SystemVerilog, MIPS Assembly</label>
+                    <label>Python sockets, TCP/UDP</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        MIPS assembly labs, digital design in SystemVerilog on Basys3, an operating-systems project in C
+                        (system calls, POSIX threads, TCP sockets) and network protocol implementations in Python.
+                        <br>
+                        <a href="https://github.com/alarazeybek/MIPS-Assembly_labs" target="_blank" rel="noopener">MIPS</a> ·
+                        <a href="https://github.com/alarazeybek/Digital-Design" target="_blank" rel="noopener">Digital Design</a> ·
+                        <a href="https://github.com/alarazeybek/CS342-Project" target="_blank" rel="noopener">OS</a> ·
+                        <a href="https://github.com/alarazeybek/Computer-Networks-Practice" target="_blank" rel="noopener">Networks</a>
+                    </p>
+                </div>
             </div>
 
             <div class="project-box">
                 <i class="uil uil-bolt"></i>
-            <h3>Computer Networks Practice</h3>
-            <div class="default-text" >
-                <h4>Computer Networks Practice</h4>
-                <h4>Protocol Implementation</h4>
-                <label>Python</label>
-                <label>Socket Programming, TCP/UDP</label>
-                <label>Network Protocols, Packet Routing</label>
-                <label>CS421 Course Projects</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    A collection of Python-based network simulation and protocol-handling scripts demonstrating core networking concepts. 
-                    The projects cover socket programming, reliable data transfer mechanisms, congestion control algorithms, and packet routing 
-                    implementations. Through modular, well-documented code, I gained hands-on experience with TCP/UDP semantics, packet loss 
-                    and retransmission handling, and network layer abstractions, reinforcing theoretical coursework through practical applications.
-                    <br>
-                    GitHub Repository: <a href="https://github.com/alarazeybek/Computer-Networks-Practice">Computer Networks Practice</a>
+                <h3>ML & Coding Practice</h3>
+                <div class="default-text">
+                    <h4>Practice archives</h4>
+                    <label>Python, Jupyter</label>
+                    <label>Java, C++</label>
+                </div>
+                <div class="hover-text">
+                    <p>
+                        Classical machine-learning experiments (preprocessing, training, evaluation) and object-oriented practice projects in Java and C++.
+                        <br>
+                        <a href="https://github.com/alarazeybek/ML-Practices" target="_blank" rel="noopener">ML</a> ·
+                        <a href="https://github.com/alarazeybek/Java_Practice_2_" target="_blank" rel="noopener">Java</a> ·
+                        <a href="https://github.com/alarazeybek/Snake-Game" target="_blank" rel="noopener">Snake</a> ·
+                        <a href="https://github.com/alarazeybek/Cxx_Practice_2" target="_blank" rel="noopener">C++ fundamentals</a> ·
+                        <a href="https://github.com/alarazeybek/Cxx_Practice" target="_blank" rel="noopener">C++ algorithms</a>
                     </p>
-            </div>
-            <h3></h3>
-            </div>
-
-            <div class="project-box">
-                <i class="uil uil-bolt"></i>
-            <h3>Machine Learning Practice</h3>
-            <div class="default-text" >
-                <h4>ML Algorithms & Model Evaluation</h4>
-                <label>Python, Jupyter Notebooks</label>
-                <label>Data Preprocessing, Feature Engineering</label>
-                <label>Model Training & Evaluation</label>
-                <label>Group Project of 5 People</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    A collection of machine learning tasks and experiments implementing classical ML algorithms and evaluation techniques 
-                    using Python and Jupyter Notebooks. The projects cover data preprocessing, model training and evaluation, and comparative 
-                    analysis of different ML models. Through hands-on implementation, I gained practical experience in data handling, 
-                    feature engineering, model design and assessment, strengthening my understanding of end-to-end ML pipeline development 
-                    and critical evaluation of model performance.
-                    <br>
-                    GitHub Repository: <a href="https://github.com/alarazeybek/ML-Practices">Machine Learning Practice</a>
-                    </p>
-            </div>
-            <h3></h3>
-            </div>
-
-
-            <div class="project-box">
-            <i class="uil uil-mobile-android"></i>
-            <h3>Hitchiking App</h3>
-            <div class="default-text" >
-                <h4>Android Mobile Application</h4>
-                <label>Java</label>
-                <label>Android Studio, Firebase</label>
-                <label>OOP and UML applied</label>
-                <label>Personal Project</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    This project addresses transportation challenges on campus, where inconvenient shuttle schedules and 
-                    insufficient services are common. Our goal is to create a safe and eco-friendly solution that connects 
-                    students with personal vehicle owners heading in the same direction. By facilitating these connections, 
-                    I aim to reduce the number of cars on the road while providing reliable rides for students. The app allows 
-                    hitchhikers to post ride requests, which drivers can accept, with all interactions recorded for safety. 
-                    This approach not only enhances transportation options but also fosters social interaction within the campus community. </p>
-            </div>
-            <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-globe"></i>
-            <h3>Bilco</h3>
-            <div class="default-text">
-                <h4>Web Application</h4>
-                <label>.NET, Dart</label>
-                <label>SignalR, Azure PostgreSQL, Flutter</label>
-                <label>OOP and UML applied</label>
-                <label>Group Project of 5 People</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    This project aims to create a secondhand sales platform primarily for students, allowing them to buy and sell 
-                    items among each other.
-                    Users can create posts for items they wish to sell, and other users can comment or send 
-                    purchase offers on these listings.
-                    The platform also includes a lost and found feature, helping users reconnect with lost belongings.
-                    A real-time chat feature enhances communication, making 
-                    negotiations easy and efficient.
-                    The responsive design ensures a user-friendly experience across all devices, while 
-                    prioritizing data privacy to protect users’ personal information.<br>
-                    Relevant link: <a href="https://bilco-ed7fe.web.app/">https://bilco.web.app/</a>
-                </p>                
-            </div>
-            <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-database"></i>
-            <h3>Ticketify</h3>
-            <div class="default-text">
-                <h4>Web Application</h4>
-                <label>Python, MySQL, Dart</label>
-                <label>Flask, Flutter</label>
-                <label>OOP and UML applied</label>
-                <label>Database Management Prioritized</label>
-                <label>Group Project of 5 People</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    This project aims to create a comprehensive ticket sales platform with multiple user types. 
-                    Regular users are the target audience who purchase tickets, while organizer users create and sell event tickets. 
-                    Worker bee users address issues reported by other user types and
-                    the admin user is responsible for generating daily reports, managing embedded system data.
-                    The application involves numerous transformations and complex inter-object relationships, 
-                    with a strong emphasis on database design and management to support efficient operations and user interactions.<br>
-                    GitHub Repository: <a href="https://github.com/At1llaes22/ticketify">https://github.com/.../ticketify</a>
-                </p>
-            </div>
-            <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-brackets-curly"></i>
-            <h3>Pine</h3>
-            <div class="default-text">
-                <h4>Programming Language</h4>
-                <label>Lex, Yacc</label>
-                <label>Group Project of 3 People</label>
-            </div>
-            <div class="hover-text">
-                <p>                    
-                    This project, Pine, is a fully functional programming language with distinctive features. 
-                    Its syntax is defined using BNF notation, which provides a clear and precise way to describe the language's 
-                    structure. To enhance its functionality, I utilized Lex for tokenization and Yacc for parsing, ensuring a 
-                    robust and efficient language framework. The combination of these tools allows for effective error handling 
-                    and enhances the overall performance of Pine, making it a powerful tool for developers.<br>
-                    GitHub Repository: <a href="https://github.com/alarazeybek/Pine">https://github.com/.../Pine</a>
-                </p>
-            </div>
-            <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-server"></i>
-            <h3>Hardware Projects</h3>
-            <div class="default-text">
-                <h4>Digital Design and Low-Level Coding</h4>
-                <label>C, System Verilog, Assembly</label>
-                <label>Basys3, Xilinix, Mars</label>
-                <label>Personal Projects</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    These projects showcase my ability to handle complex, low-level computing tasks and digital design. 
-                    MIPS Assembly Labs cover core MIPS concepts like control flow, recursion, and I/O. 
-                    Digital Design Labs focus on Verilog, exploring logic gates, ALUs, and memory design, with practical simulations of both combinational and sequential logic. 
-                    The Operating System Project involves systems programming in C, covering system calls, multithreading using POSIX threads, and TCP socket programming. 
-                    <br>
-                    GitHub Repository: <a href="https://github.com/alarazeybek/MIPS-Assembly_labs">MIPS-Assembly_labs</a><br>                    
-                    GitHub Repository: <a href="https://github.com/alarazeybek/Digital-Design">Digital-Design</a><br>                    
-                    GitHub Repository: <a href="https://github.com/alarazeybek/CS342-Project">Operating-System</a>
-                </p>                
-            </div>
-            <h3></h3>
-            </div>
-            <div class="project-box">
-            <i class="uil uil-bolt"></i>
-            <h3>Coding Practices</h3>
-            <div class="default-text">
-                <h4>OOP Language Small Projects Archive</h4>
-                <label>Java, C++</label>
-                <label>Personal Project</label>
-            </div>
-            <div class="hover-text">
-                <p>
-                    This section showcases a personal archive of small projects developed using object-oriented programming (OOP) 
-                    principles in Java and C++. These projects serve as practical examples of coding practices, illustrating the 
-                    application of OOP concepts in real-world scenarios.
-                    <br>
-                    <br>
-                    Java GitHub Repository: <a href="https://github.com/alarazeybek/Java_Practice_2_">java_algo_problems</a><br>
-                    Java GitHub Repository: <a href="https://github.com/alarazeybek/Snake-Game">java_game_1</a><br>
-                    C++ GitHub Repository: <a href="https://github.com/alarazeybek/Cxx_Practice_2">cpp_cs_fundamentals</a><br>
-                    C++ GitHub Repository: <a href="https://github.com/alarazeybek/Cxx_Practice">cpp_algo_problems</a>
-                </p>                
-            </div>
-            <h3></h3>
+                </div>
             </div>
         </div>
       </section>
 
-       <!-- -------------- HOBBIES BOX ---------------- -->
-
+       <!-- -------------- AWARDS & HOBBIES BOX ---------------- -->
        <section class="section" id="hobbies">
         <div class="top-header">
-            <h1>Certificates & Hobbies</h1>
+            <h1>Awards, Certificates & Hobbies</h1>
         </div>
-    
+
         <div class="row">
-            <!-- Certificates Column (70%) -->
             <div class="col-70">
                 <div class="hobbies-info">
-                    <h3>Licenses & Certificates</h3>
-                    <p>
-                        <strong>2013-2018</strong> Volleyball License, Republic of Turkey Ministry of Sports General Directorate of Sports<br>
-                        <strong>2018</strong> Kangourou Sans Frontieres International Math Competition Finalist<br>
-                        <strong>2019</strong> International Contemporary Art Exhibition ICAS, Turkish American Association Izmir<br>
-                        <strong>2019</strong> Prize of French-Speaking High School Student in Turkey, Lycée Français Pierre Loti d’Istanbul and French Embassy<br>
-                        <strong>2020</strong> GSMUN participation as a delegate, University of Galatasaray<br>
-                        <strong>2020</strong> Dalf B2 certificate, Institut Français <br>
-                        <strong>2023</strong> Turkey Interuniversity Women's Team Squash Tournament 2nd Place<br>
-                        <strong>2025</strong> IELTS 7.0 certificate, British Council
-                    </p>
+                    <h3>Awards & Certificates</h3>
+                    <ul class="timeline">
+                        <li><strong>2026</strong> fal.ai special award for Best Data Science, Wraith x fal Hackathon, Ankara (team of 3)</li>
+                        <li><strong>2025</strong> Plutos Equities: Bilkent graduation project award, accepted to TÜBİTAK BiGG</li>
+                        <li><strong>2025</strong> IELTS 7.0, British Council</li>
+                        <li><strong>2023</strong> Turkey Interuniversity Women's Squash Team Tournament, 2nd place</li>
+                        <li><strong>2020</strong> DALF B2, Institut Français</li>
+                        <li><strong>2020</strong> GSMUN delegate, Galatasaray University</li>
+                        <li><strong>2019</strong> Prize for French-speaking high school students in Turkey, Lycée Pierre Loti and the French Embassy</li>
+                        <li><strong>2019</strong> International Contemporary Art Exhibition ICAS, Turkish American Association İzmir</li>
+                        <li><strong>2018</strong> Kangourou Sans Frontières International Math Competition finalist</li>
+                        <li><strong>2013–2018</strong> Volleyball license, Turkish Ministry of Youth and Sports</li>
+                    </ul>
                 </div>
             </div>
-        
-            <!-- Hobbies Column (30%) -->
+
             <div class="col-30">
                 <div class="hobbies-info">
                     <h3>Hobbies</h3>
-                    <p>
-                        <ul>
-                            <li><strong style="color: #333;">Photography</strong> - <a href="https://www.instagram.com/azphotographe/">azphotographe</a></li>
-                            <li><strong style="color: #333;">Squash</strong> - University Squash Team</li>
-                            <li><strong style="color: #333;">Volleyball</strong> - High School Volleyball Team</li>
-                            <li><strong style="color: #333;">Guitar</strong></li>
-                            <li><strong style="color: #333;">Piano</strong></li>
-                            <li><strong style="color: #333;">Trumpet</strong></li>
-                            <li><strong style="color: #333;">Hike</strong></li>
-                        </ul>
-                    </p>
-                    
+                    <ul class="hobby-list">
+                        <li><i class="uil uil-camera"></i><span><strong>Photography</strong> · <a href="https://www.instagram.com/azphotographe/" target="_blank" rel="noopener">@azphotographe</a></span></li>
+                        <li><i class="uil uil-trophy"></i><span><strong>Squash</strong> · University team</span></li>
+                        <li><i class="uil uil-basketball"></i><span><strong>Volleyball</strong> · High school team</span></li>
+                        <li><i class="uil uil-music"></i><span><strong>Guitar, piano, trumpet</strong></span></li>
+                        <li><i class="uil uil-mountains"></i><span><strong>Hiking</strong></span></li>
+                    </ul>
                 </div>
-
             </div>
         </div>
-        
-        <!-- Volunteer Work Section -->
+
         <div class="hobbies-info">
-            <h3>Volunteer Work</h3>
-            <p>
-                <strong>2019</strong> Active Participation in Concordia <a href="https://concordiagreenhouse.com/">the Green House Project</a>, GSM and association Concordia: Renovation of a house's exterior wall over two weeks at Bassouses, France.<br>
-                <strong>2022</strong> The Thirtieth Library Construction of “<a href="https://w3.bilkent.edu.tr/www/ogrenci-dekanligi/toplumsal-duyarlilik-projeleri/">TDP Club: GunKoy Poject</a>” for Turkish Villages: Going to village schools that don't have a library and building a library for them.
-                 We constructed the thirtieth library in two days at “Gokkaya Primary School”, Turkey. <br>
-                <strong>2021-2023</strong> Organization Coordinator of <a href="https://www.instagram.com/bilkentfotografcilikulubu/">Bilkent Photography Club</a>: Organizing the social activities and trainings of the 491-person BFK club. Making photography trips out of town. 
-                <strong>2024-2025</strong> Social Media Coordinator of <a href="https://w3.bilkent.edu.tr/bilkent/dean-of-students-office/social-awareness-projects/">Bilkent EnDost TDP Club</a>: Organized activities that support children with disabilities.
-            </p>
+            <h3>Leadership & Volunteering</h3>
+            <ul class="timeline">
+                <li><strong>2024–2025</strong> Social Media Coordinator, <a href="https://w3.bilkent.edu.tr/bilkent/dean-of-students-office/social-awareness-projects/" target="_blank" rel="noopener">Bilkent EnDost TDP Club</a>: organized activities that support children with disabilities.</li>
+                <li><strong>2022</strong> Built the 30th library of the <a href="https://w3.bilkent.edu.tr/www/ogrenci-dekanligi/toplumsal-duyarlilik-projeleri/" target="_blank" rel="noopener">TDP GünKöy project</a> in two days at Gökkaya Primary School, for village schools without a library.</li>
+                <li><strong>2021–2023</strong> Organization Coordinator, <a href="https://www.instagram.com/bilkentfotografcilikulubu/" target="_blank" rel="noopener">Bilkent Photography Club</a>: social activities, trainings and photo trips for 491 members.</li>
+                <li><strong>2019</strong> <a href="https://concordiagreenhouse.com/" target="_blank" rel="noopener">Concordia Green House Project</a>: two weeks renovating a house's exterior wall in Bassouses, France.</li>
+            </ul>
         </div>
-        
     </section>
-    
 
        <!-- -------------- CONTACT BOX ---------------- -->
-
        <section class="section" id="contact">
           <div class="top-header">
             <h1>Get in touch</h1>
-            <span></span>
+            <span>Open to interesting AI engineering work and collaborations.</span>
           </div>
           <div class="row">
              <div class="col">
                 <div class="contact-info">
                     <h2>Find Me <i class="uil uil-corner-right-down"></i></h2>
-                    <p><i class="uil uil-envelope"></i> Email: alara.zeybek@ug.bilkent.edu.tr</p>
-                    <p><i class="uil uil-envelope"></i> Email: alarazeybek@gmail.com</p>
-                    <p><i class="uil uil-phone"></i> Phone: +90 545 476 5095</p>
+                    <p><i class="uil uil-envelope"></i> <a href="mailto:alarazeybek@gmail.com">alarazeybek@gmail.com</a></p>
+                    <p><i class="uil uil-phone"></i> <a href="tel:+905454765095">+90 545 476 5095</a></p>
+                    <p><i class="uil uil-linkedin-alt"></i> <a href="https://www.linkedin.com/in/alara-zeybek/" target="_blank" rel="noopener">linkedin.com/in/alara-zeybek</a></p>
+                    <p><i class="uil uil-github-alt"></i> <a href="https://github.com/alarazeybek" target="_blank" rel="noopener">github.com/alarazeybek</a></p>
                 </div>
              </div>
              <div class="col">
                 <div class="quote-box">
                     <blockquote>
                         "Great things in business are never done by one person; they're done by a team of people."
-                        <p style="text-align: right; padding-right: 25px;">— Steve Jobs</p>
+                        <cite>— Steve Jobs</cite>
                     </blockquote>
                 </div>
              </div>
           </div>
        </section>
-
     </main>
 
 
@@ -746,45 +715,34 @@
         </div>
         <div class="middle-footer">
             <ul class="footer-menu">
-                <li class="footer_menu_list">
-                    <a href="#home">Home</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#about">About</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#projects">Projects</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#hobbies">Hobbies</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#contact">Contact</a>
-                </li>
+                <li class="footer_menu_list"><a href="#home">Home</a></li>
+                <li class="footer_menu_list"><a href="#about">About</a></li>
+                <li class="footer_menu_list"><a href="#experiences">Experience</a></li>
+                <li class="footer_menu_list"><a href="#projects">Projects</a></li>
+                <li class="footer_menu_list"><a href="#hobbies">Awards</a></li>
+                <li class="footer_menu_list"><a href="#contact">Contact</a></li>
             </ul>
         </div>
         <div class="footer-social-icons">
-            <a href="http://linkedin.com/in/alara-zeybek-189479219" target="_blank">
+            <a href="https://www.linkedin.com/in/alara-zeybek/" target="_blank" rel="noopener" aria-label="LinkedIn">
                 <div class="icon"><i class="uil uil-linkedin-alt"></i></div>
             </a>
-            <a href="https://github.com/alarazeybek" target="_blank">
+            <a href="https://github.com/alarazeybek" target="_blank" rel="noopener" aria-label="GitHub">
                 <div class="icon"><i class="uil uil-github-alt"></i></div>
             </a>
         </div>
         <div class="bottom-footer">
-            <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Alara Zeybek</a> - All rights reserved</p>
+            <p>Copyright &copy; <span id="year">2026</span> <a href="#home">Alara Zeybek</a> - All rights reserved</p>
         </div>
     </footer>
 
     </div>
 
-
-
     <!-- ----- TYPING JS Link ----- -->
     <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
 
-       <!-- ----- SCROLL REVEAL JS Link----- -->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- ----- SCROLL REVEAL JS Link----- -->
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
 
     <!-- ----- MAIN JS ----- -->
     <script src="assets/js/main.js"></script>
